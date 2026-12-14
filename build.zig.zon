@@ -1,0 +1,25 @@
+.{
+    .name = .zig_imgui,
+    .version = "0.0.0",
+    .fingerprint = 0x89399d349cded06c,
+    .minimum_zig_version = "0.17.0-dev.1811+6716bf52e",
+    .dependencies = .{
+        .zgui = .{
+            .path = "vendor/zgui",
+        },
+        .zglfw = .{
+            .path = "vendor/zglfw",
+        },
+        .zopengl = .{
+            .path = "vendor/zopengl",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "vendor",
+        "README.md",
+    },
+    .hash = "system_sdk-0.3.0-dev-alwUNnYaaAJAtIdE2fg4NQfDqEKs7QCXy_qYukAOBfmF",
+}
